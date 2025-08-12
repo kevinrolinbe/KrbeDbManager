@@ -4,3 +4,7 @@
 config.json
 
 files/in/
+
+__pycache__/
+
+files/

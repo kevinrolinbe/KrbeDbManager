@@ -1,0 +1,44 @@
+{
+    "connections": [
+        {
+            "name": "default_mysql",
+            "type": "mysql",
+            "version": "8.0",
+            "host": "localhost",
+            "port": 3306,
+            "user": "root",
+            "password": "",
+            "database": ""
+        },
+        {
+            "name": "prod_mysql",
+            "type": "mysql",
+            "version": "8.0",
+            "host": "prod_host",
+            "port": 3306,
+            "user": "prod_user",
+            "password": "",
+            "database": "prod_db"
+        },
+        {
+            "name": "default_postgres",
+            "type": "postgres",
+            "version": "16",
+            "host": "localhost",
+            "port": 5432,
+            "user": "postgres",
+            "password": "",
+            "database": ""
+        },
+        {
+            "name": "prod_postgres",
+            "type": "postgres",
+            "version": "16",
+            "host": "prod_host",
+            "port": 5432,
+            "user": "prod_user",
+            "password": "",
+            "database": "prod_db"
+        }
+    ]
+} 
