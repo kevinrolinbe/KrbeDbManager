@@ -1,8 +1,13 @@
 FROM python:3.11-slim
 
-# Installation des dépendances système
-RUN apt-get update && apt-get install -y \
-    postgresql-client \
+# Ajout du dépôt officiel PostgreSQL et installation de la clé
+RUN apt-get update && \
+    apt-get install -y wget gnupg lsb-release && \
+    sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt $(lsb_release -cs)-pgdg main" > /etc/apt/sources.list.d/pgdg.list' && \
+    wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | apt-key add - && \
+    apt-get update && \
+    apt-get install -y \
+    postgresql-client-16 \
     default-mysql-client \
     && rm -rf /var/lib/apt/lists/*
 
